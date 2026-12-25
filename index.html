@@ -7,99 +7,161 @@
   <meta name="description" content="Curated tech job openings across languages, roles, and Indian cities plus remote. Updated twice daily at 11:00 AM and 7:00 PM IST." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f6f8fb;
+      --bg: #f4f7fb;
+      --bg-gradient: radial-gradient(circle at 12% 0%, rgba(37, 99, 235, 0.08), transparent 40%),
+                     radial-gradient(circle at 88% 4%, rgba(14, 165, 233, 0.07), transparent 36%);
+      --header-bg: rgba(255, 255, 255, 0.84);
       --surface: #ffffff;
-      --surface-soft: #f0f4f9;
-      --border: #dfe5ee;
-      --border-strong: #c8d2e0;
-      --text: #111827;
-      --text-muted: #526071;
-      --text-subtle: #6b7888;
+      --surface-soft: #f1f5f9;
+      --surface-hover: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+
       --accent: #2563eb;
       --accent-hover: #1d4ed8;
       --accent-soft: #eff6ff;
       --accent-border: #bfdbfe;
-      --banner-bg: #fff8eb;
-      --banner-border: #f6d58e;
-      --banner-text: #7c4a03;
+
+      --applied-border: #16a34a;
+      --applied-strip: linear-gradient(90deg, #16a34a, #22c55e);
+      --applied-tint: rgba(22, 163, 74, 0.055);
+      --applied-badge-bg: #dcfce7;
+      --applied-badge-text: #166534;
+      --applied-badge-border: #86efac;
+      --applied-glow: rgba(22, 163, 74, 0.16);
+
+      --banner-bg: #fffbeb;
+      --banner-border: #fcd34d;
+      --banner-text: #78350f;
+      --banner-dot: #f59e0b;
+
       --today-bg: #ecfdf5;
       --today-text: #065f46;
       --today-border: #a7f3d0;
       --recent-bg: #eff6ff;
       --recent-text: #1e40af;
       --recent-border: #bfdbfe;
-      --older-bg: #f3f4f6;
-      --older-text: #4b5563;
-      --older-border: #e5e7eb;
+      --older-bg: #f1f5f9;
+      --older-text: #475569;
+      --older-border: #e2e8f0;
+
       --remote-bg: #f5f3ff;
       --remote-text: #5b21b6;
       --remote-border: #ddd6fe;
-      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
-      --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
-      --radius: 14px;
+
+      --linkedin-bg: #eff6ff;
+      --linkedin-text: #1d4ed8;
+      --linkedin-border: #bfdbfe;
+      --naukri-bg: #ecfeff;
+      --naukri-text: #0e7490;
+      --naukri-border: #a5f3fc;
+
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03);
+      --shadow-md: 0 12px 28px -8px rgba(15, 23, 42, 0.12), 0 4px 10px -4px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 20px 40px -12px rgba(15, 23, 42, 0.16);
+      --radius: 16px;
+      --radius-sm: 10px;
     }
 
     [data-theme="dark"] {
-      --bg: #0b1120;
-      --surface: #111a2e;
-      --surface-soft: #17223a;
-      --border: #22304d;
-      --border-strong: #32456b;
+      --bg: #070d1a;
+      --bg-gradient: radial-gradient(circle at 12% 0%, rgba(59, 130, 246, 0.14), transparent 42%),
+                     radial-gradient(circle at 88% 4%, rgba(14, 165, 233, 0.1), transparent 36%);
+      --header-bg: rgba(11, 18, 34, 0.82);
+      --surface: #0f172a;
+      --surface-soft: #162238;
+      --surface-hover: #131e33;
+      --border: #1e2d47;
+      --border-strong: #2f4368;
       --text: #f1f5f9;
       --text-muted: #a6b4ca;
       --text-subtle: #8293ae;
+
       --accent: #3b82f6;
       --accent-hover: #60a5fa;
-      --accent-soft: rgba(59, 130, 246, 0.14);
-      --accent-border: rgba(96, 165, 250, 0.35);
-      --banner-bg: rgba(245, 158, 11, 0.12);
-      --banner-border: rgba(245, 158, 11, 0.35);
-      --banner-text: #fcd34d;
-      --today-bg: rgba(16, 185, 129, 0.14);
+      --accent-soft: rgba(59, 130, 246, 0.15);
+      --accent-border: rgba(96, 165, 250, 0.36);
+
+      --applied-border: #22c55e;
+      --applied-strip: linear-gradient(90deg, #16a34a, #4ade80);
+      --applied-tint: rgba(34, 197, 94, 0.09);
+      --applied-badge-bg: rgba(34, 197, 94, 0.18);
+      --applied-badge-text: #86efac;
+      --applied-badge-border: rgba(74, 222, 128, 0.38);
+      --applied-glow: rgba(34, 197, 94, 0.2);
+
+      --banner-bg: rgba(245, 158, 11, 0.1);
+      --banner-border: rgba(245, 158, 11, 0.34);
+      --banner-text: #fde68a;
+      --banner-dot: #fbbf24;
+
+      --today-bg: rgba(16, 185, 129, 0.15);
       --today-text: #6ee7b7;
-      --today-border: rgba(16, 185, 129, 0.32);
-      --recent-bg: rgba(59, 130, 246, 0.14);
+      --today-border: rgba(52, 211, 153, 0.32);
+      --recent-bg: rgba(59, 130, 246, 0.15);
       --recent-text: #93c5fd;
-      --recent-border: rgba(59, 130, 246, 0.32);
-      --older-bg: #1b2740;
+      --recent-border: rgba(96, 165, 250, 0.32);
+      --older-bg: #18243a;
       --older-text: #9fb0c8;
-      --older-border: #2b3c5e;
+      --older-border: #283a59;
+
       --remote-bg: rgba(139, 92, 246, 0.16);
       --remote-text: #c4b5fd;
-      --remote-border: rgba(139, 92, 246, 0.35);
-      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
-      --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.45);
+      --remote-border: rgba(167, 139, 250, 0.35);
+
+      --linkedin-bg: rgba(59, 130, 246, 0.15);
+      --linkedin-text: #93c5fd;
+      --linkedin-border: rgba(96, 165, 250, 0.3);
+      --naukri-bg: rgba(6, 182, 212, 0.14);
+      --naukri-text: #67e8f9;
+      --naukri-border: rgba(34, 211, 238, 0.28);
+
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 14px 32px -8px rgba(0, 0, 0, 0.55);
+      --shadow-lg: 0 22px 44px -10px rgba(0, 0, 0, 0.65);
     }
 
     *, *::before, *::after {
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
+      min-height: 100vh;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: var(--bg);
+      background-color: var(--bg);
+      background-image: var(--bg-gradient);
+      background-repeat: no-repeat;
       color: var(--text);
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      max-width: 1160px;
+      max-width: 1200px;
       margin: 0 auto;
       padding: 0 20px;
     }
 
-    /* Header */
+    /* Sticky Glassmorphic Header */
     .site-header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
       z-index: 40;
+      background: var(--header-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
     }
 
     .header-inner {
@@ -107,52 +169,124 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding: 14px 0;
+      padding: 13px 0;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       text-decoration: none;
       color: inherit;
+      min-width: 0;
     }
 
     .brand-mark {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #2563eb, #0ea5e9);
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
       display: grid;
       place-items: center;
       color: #ffffff;
-      font-weight: 700;
-      font-size: 16px;
+      box-shadow: 0 6px 16px -4px rgba(37, 99, 235, 0.45);
       flex-shrink: 0;
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
 
     .brand-text h1 {
       margin: 0;
       font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+
+    .brand-beta {
+      font-size: 10px;
       font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.2;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
     }
 
     .brand-text p {
-      margin: 0;
+      margin: 1px 0 0;
       font-size: 12px;
       color: var(--text-subtle);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .hdr-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .hdr-schedule .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+      flex-shrink: 0;
+    }
+
+    .hdr-applied-btn {
+      cursor: pointer;
+      color: var(--applied-badge-text);
+      background: var(--applied-badge-bg);
+      border-color: var(--applied-badge-border);
+      font-family: inherit;
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+
+    .hdr-applied-btn:hover {
+      filter: brightness(0.96);
+      transform: translateY(-1px);
     }
 
     .theme-btn {
+      height: 36px;
+      padding: 0 12px;
       border: 1px solid var(--border);
-      background: var(--surface-soft);
+      background: var(--surface);
       color: var(--text);
-      border-radius: 9px;
-      padding: 8px 12px;
-      font-size: 13px;
-      font-weight: 500;
+      border-radius: 999px;
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -162,54 +296,140 @@
 
     .theme-btn:hover {
       border-color: var(--border-strong);
+      background: var(--surface-soft);
     }
 
-    /* Update Schedule Notice Banner */
-    .notice-banner {
-      margin: 20px 0 18px;
-      padding: 14px 18px;
+    /* Hero / Overview Header Section */
+    .hero-card {
+      margin: 20px 0 16px;
+      padding: 20px 22px;
       border-radius: var(--radius);
-      background: var(--banner-bg);
-      border: 1px solid var(--banner-border);
-      color: var(--banner-text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 18px;
     }
 
-    .notice-main {
-      display: flex;
+    .hero-copy {
+      max-width: 640px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
       align-items: center;
-      gap: 10px;
-      font-size: 14px;
-      font-weight: 600;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--banner-text);
+      background: var(--banner-bg);
+      border: 1px solid var(--banner-border);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 10px;
     }
 
     .pulse-dot {
-      width: 9px;
-      height: 9px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
-      background: #d97706;
-      box-shadow: 0 0 0 4px rgba(217, 119, 6, 0.2);
+      background: var(--banner-dot);
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.24);
       flex-shrink: 0;
     }
 
-    .notice-meta {
+    .hero-copy h2 {
+      margin: 0;
+      font-size: clamp(20px, 2.4vw, 25px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .hero-copy p {
+      margin: 6px 0 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .hero-meta-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      font-size: 13px;
+      align-items: center;
+      gap: 8px 16px;
+      margin-top: 10px;
+      font-size: 12.5px;
       font-weight: 500;
-      opacity: 0.95;
+      color: var(--text-subtle);
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .hero-meta-item strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(92px, 1fr));
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .stat-tile {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .stat-tile.stat-green {
+      background: var(--applied-badge-bg);
+      border-color: var(--applied-badge-border);
+    }
+
+    .stat-tile .stat-num {
+      display: block;
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .stat-tile.stat-green .stat-num {
+      color: var(--applied-badge-text);
+    }
+
+    .stat-tile .stat-label {
+      display: block;
+      margin-top: 3px;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+    }
+
+    .stat-tile.stat-green .stat-label {
+      color: var(--applied-badge-text);
+      opacity: 0.9;
     }
 
     .preview-banner {
       display: none;
-      margin: -6px 0 16px;
+      margin: 0 0 16px;
       padding: 10px 14px;
-      border-radius: 10px;
+      border-radius: 12px;
       background: var(--accent-soft);
       border: 1px solid var(--accent-border);
       color: var(--accent);
@@ -219,10 +439,12 @@
 
     /* Filters Card */
     .filters-card {
+      position: relative;
+      z-index: 25;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 18px;
+      padding: 16px 18px;
       box-shadow: var(--shadow-sm);
       margin-bottom: 18px;
     }
@@ -241,11 +463,11 @@
     }
 
     .filter-group label {
-      font-size: 12px;
-      font-weight: 600;
+      font-size: 11.5px;
+      font-weight: 700;
       color: var(--text-muted);
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.045em;
     }
 
     .input,
@@ -255,19 +477,20 @@
       height: 44px;
       padding: 0 13px;
       border: 1px solid var(--border);
-      border-radius: 10px;
-      background: var(--surface);
+      border-radius: var(--radius-sm);
+      background: var(--surface-hover);
       color: var(--text);
       font: inherit;
       font-size: 14px;
       outline: none;
-      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
     }
 
     .input:focus,
     .select:focus,
     .multi-trigger:focus-visible,
     .multi-trigger[aria-expanded="true"] {
+      background: var(--surface);
       border-color: var(--accent);
       box-shadow: 0 0 0 3px var(--accent-soft);
     }
@@ -292,15 +515,15 @@
       top: calc(100% + 6px);
       left: 0;
       right: 0;
-      min-width: 310px;
+      min-width: 315px;
       max-height: 360px;
       overflow-y: auto;
       background: var(--surface);
       border: 1px solid var(--border-strong);
-      border-radius: 12px;
-      box-shadow: var(--shadow-md);
+      border-radius: 14px;
+      box-shadow: var(--shadow-lg);
       padding: 12px;
-      z-index: 50;
+      z-index: 60;
       display: none;
     }
 
@@ -364,14 +587,16 @@
       background: none;
       border: none;
       color: var(--accent);
+      font: inherit;
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
       padding: 4px 6px;
+      border-radius: 6px;
     }
 
     .btn-link:hover {
-      text-decoration: underline;
+      background: var(--accent-soft);
     }
 
     /* Active filter chips */
@@ -394,7 +619,7 @@
       padding: 4px 10px;
       border-radius: 999px;
       font-size: 12px;
-      font-weight: 500;
+      font-weight: 600;
       background: var(--accent-soft);
       color: var(--accent);
       border: 1px solid var(--accent-border);
@@ -418,7 +643,7 @@
       justify-content: space-between;
       gap: 12px;
       margin-bottom: 14px;
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--text-muted);
     }
 
@@ -426,64 +651,193 @@
       color: var(--text);
     }
 
+    .results-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .status-pills {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+
+    .status-pill {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .status-pill:hover {
+      color: var(--text);
+      background: var(--surface-soft);
+    }
+
+    .status-pill.active {
+      background: var(--text);
+      color: var(--surface);
+    }
+
+    .status-pill.active[data-status="applied"] {
+      color: var(--applied-badge-text);
+      background: var(--applied-badge-bg);
+    }
+
     .sort-wrap {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       font-size: 13px;
     }
 
     .sort-select {
       height: 36px;
       padding: 0 10px;
-      border-radius: 8px;
+      border-radius: 9px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
       font: inherit;
       font-size: 13px;
+      font-weight: 500;
     }
 
     /* Jobs Grid */
     .jobs-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 18px;
     }
 
     .job-card {
+      position: relative;
+      overflow: hidden;
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 2px solid var(--border);
       border-radius: var(--radius);
-      padding: 18px;
+      padding: 18px 18px 16px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 13px;
       box-shadow: var(--shadow-sm);
-      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+      transition: transform 0.16s ease, border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+
+    .job-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: transparent;
+      transition: background 0.18s ease;
     }
 
     .job-card:hover {
-      transform: translateY(-2px);
+      transform: translateY(-3px);
       border-color: var(--border-strong);
       box-shadow: var(--shadow-md);
     }
 
-    .card-top {
+    /* Green-bordered applied state */
+    .job-card.applied {
+      border-color: var(--applied-border);
+      background: linear-gradient(180deg, var(--applied-tint) 0%, var(--surface) 48%);
+      box-shadow: 0 4px 16px -4px var(--applied-glow);
+    }
+
+    .job-card.applied::before {
+      background: var(--applied-strip);
+    }
+
+    .job-card.applied:hover {
+      border-color: var(--applied-border);
+      box-shadow: 0 12px 26px -6px var(--applied-glow);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .company-row {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 8px;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .company-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+    }
+
+    .av-0 { background: #dbeafe; color: #1e40af; }
+    .av-1 { background: #dcfce7; color: #166534; }
+    .av-2 { background: #ede9fe; color: #5b21b6; }
+    .av-3 { background: #ffedd5; color: #9a3412; }
+    .av-4 { background: #cffafe; color: #155e75; }
+    .av-5 { background: #fce7f3; color: #9d174d; }
+
+    [data-theme="dark"] .av-0 { background: rgba(59, 130, 246, 0.22); color: #93c5fd; border-color: rgba(96, 165, 250, 0.25); }
+    [data-theme="dark"] .av-1 { background: rgba(34, 197, 94, 0.2); color: #86efac; border-color: rgba(74, 222, 128, 0.25); }
+    [data-theme="dark"] .av-2 { background: rgba(139, 92, 246, 0.22); color: #c4b5fd; border-color: rgba(167, 139, 250, 0.25); }
+    [data-theme="dark"] .av-3 { background: rgba(249, 115, 22, 0.2); color: #fdba74; border-color: rgba(251, 146, 60, 0.25); }
+    [data-theme="dark"] .av-4 { background: rgba(6, 182, 212, 0.2); color: #67e8f9; border-color: rgba(34, 211, 238, 0.25); }
+    [data-theme="dark"] .av-5 { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; border-color: rgba(244, 114, 182, 0.25); }
+
+    .company-info {
+      min-width: 0;
+    }
+
+    .job-company {
+      margin: 0;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-badges {
+      display: flex;
+      align-items: center;
       flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 3px;
     }
 
     .date-badge {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: 12px;
+      gap: 4px;
+      font-size: 11.5px;
       font-weight: 600;
-      padding: 4px 10px;
+      padding: 2px 8px;
       border-radius: 999px;
       border: 1px solid transparent;
     }
@@ -506,45 +860,83 @@
       border-color: var(--older-border);
     }
 
-    .source-badge {
+    .applied-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
       font-size: 11px;
-      font-weight: 600;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--applied-badge-bg);
+      color: var(--applied-badge-text);
+      border: 1px solid var(--applied-badge-border);
+    }
+
+    .source-badge {
+      font-size: 10.5px;
+      font-weight: 700;
       padding: 3px 8px;
       border-radius: 6px;
       background: var(--surface-soft);
       color: var(--text-muted);
       border: 1px solid var(--border);
       text-transform: uppercase;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .source-badge.linkedin {
+      background: var(--linkedin-bg);
+      color: var(--linkedin-text);
+      border-color: var(--linkedin-border);
+    }
+
+    .source-badge.naukri {
+      background: var(--naukri-bg);
+      color: var(--naukri-text);
+      border-color: var(--naukri-border);
     }
 
     .job-title {
       margin: 0;
-      font-size: 16.5px;
+      font-size: 17px;
       font-weight: 700;
-      line-height: 1.35;
+      letter-spacing: -0.015em;
+      line-height: 1.32;
       color: var(--text);
-    }
-
-    .job-company {
-      margin: 2px 0 0;
-      font-size: 14px;
-      font-weight: 500;
-      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
 
     .job-meta {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px 14px;
+      gap: 8px 12px;
       font-size: 13px;
       color: var(--text-muted);
     }
 
+    .meta-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .meta-inline svg {
+      color: var(--text-subtle);
+      flex-shrink: 0;
+    }
+
     .remote-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
       font-size: 11px;
-      font-weight: 600;
+      font-weight: 700;
       padding: 2px 8px;
       border-radius: 999px;
       background: var(--remote-bg);
@@ -559,7 +951,7 @@
     }
 
     .tag {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 500;
       padding: 3px 9px;
       border-radius: 7px;
@@ -568,51 +960,157 @@
       border: 1px solid var(--border);
     }
 
+    .tag.tag-more {
+      font-weight: 600;
+      color: var(--text-subtle);
+    }
+
     .card-footer {
       margin-top: auto;
       padding-top: 12px;
-      border-top: 1px solid var(--border);
+      border-top: 1px dashed var(--border);
       display: flex;
-      align-items: center;
-      justify-content: space-between;
+      flex-direction: column;
       gap: 10px;
     }
 
-    .posted-exact {
+    .posted-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
       font-size: 12px;
       color: var(--text-subtle);
     }
 
-    .posted-exact strong {
+    .posted-row strong {
       color: var(--text-muted);
       font-weight: 600;
     }
 
+    .applied-date-note {
+      color: var(--applied-badge-text);
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Manual Tick / Untick Checkbox Control */
+    .tick-control {
+      flex: 1;
+      height: 39px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface-hover);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .tick-control:hover {
+      border-color: var(--applied-border);
+      color: var(--applied-badge-text);
+      background: var(--applied-tint);
+    }
+
+    .tick-control:focus-within {
+      box-shadow: 0 0 0 3px var(--applied-glow);
+      border-color: var(--applied-border);
+    }
+
+    .tick-control.is-checked {
+      background: var(--applied-badge-bg);
+      border-color: var(--applied-border);
+      color: var(--applied-badge-text);
+    }
+
+    .tick-input {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      border-radius: 5px;
+      border: 1.8px solid var(--border-strong);
+      background: var(--surface);
+      display: grid;
+      place-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .tick-input::before {
+      content: "";
+      width: 9px;
+      height: 5px;
+      border-left: 2px solid #ffffff;
+      border-bottom: 2px solid #ffffff;
+      transform: rotate(-45deg) scale(0) translate(1px, -1px);
+      transition: transform 0.12s ease;
+    }
+
+    .tick-input:checked {
+      background: #16a34a;
+      border-color: #16a34a;
+    }
+
+    .tick-input:checked::before {
+      transform: rotate(-45deg) scale(1) translate(0.5px, -0.5px);
+    }
+
     .apply-btn {
+      flex: 1.15;
+      height: 39px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 8px 15px;
-      border-radius: 9px;
+      padding: 0 13px;
+      border-radius: var(--radius-sm);
       background: var(--accent);
       color: #ffffff;
       text-decoration: none;
       font-size: 13px;
       font-weight: 600;
       white-space: nowrap;
-      transition: background 0.15s ease;
+      transition: background 0.15s ease, transform 0.12s ease;
     }
 
     .apply-btn:hover {
       background: var(--accent-hover);
     }
 
+    .apply-btn.is-reopen {
+      background: #15803d;
+    }
+
+    .apply-btn.is-reopen:hover {
+      background: #166534;
+    }
+
     /* Empty & Load More */
     .empty-state {
       grid-column: 1 / -1;
       text-align: center;
-      padding: 52px 20px;
+      padding: 56px 20px;
       background: var(--surface);
       border: 1px dashed var(--border-strong);
       border-radius: var(--radius);
@@ -627,11 +1125,11 @@
     .load-more-wrap {
       display: flex;
       justify-content: center;
-      margin: 26px 0 10px;
+      margin: 26px 0 8px;
     }
 
     .load-more-btn {
-      padding: 11px 22px;
+      padding: 11px 24px;
       border-radius: 10px;
       border: 1px solid var(--border-strong);
       background: var(--surface);
@@ -640,32 +1138,319 @@
       font-size: 14px;
       font-weight: 600;
       cursor: pointer;
+      box-shadow: var(--shadow-sm);
     }
 
     .load-more-btn:hover {
       background: var(--surface-soft);
     }
 
-    /* Footer */
-    footer {
-      margin-top: 38px;
-      padding: 22px 0 36px;
-      border-top: 1px solid var(--border);
-      font-size: 13px;
-      color: var(--text-subtle);
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 12px;
+      padding: 11px 16px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.36);
       display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 10px;
+      align-items: center;
+      gap: 12px;
+      font-size: 13.5px;
+      max-width: calc(100vw - 28px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 90;
     }
 
-    @media (max-width: 860px) {
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+      pointer-events: auto;
+    }
+
+    .toast-action {
+      border: 1px solid rgba(251, 191, 36, 0.55);
+      background: rgba(245, 158, 11, 0.16);
+      color: #fde68a;
+      border-radius: 8px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .toast-action:hover {
+      background: rgba(245, 158, 11, 0.28);
+    }
+
+    .toast-close {
+      border: none;
+      background: none;
+      color: #94a3b8;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 0 2px;
+    }
+
+    /* Unified Full-Width Footer */
+    .site-footer {
+      width: 100%;
+      margin-top: 56px;
+      padding: 36px 0 26px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-support-card {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px 24px;
+      padding: 24px 28px;
+      margin: 0 0 32px;
+      border-radius: 16px;
+      background:
+        radial-gradient(circle at 8% 50%, rgba(245, 158, 11, 0.2), transparent 42%),
+        linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      border: 1px solid #334155;
+      box-shadow: 0 14px 30px -14px rgba(15, 23, 42, 0.42);
+    }
+
+    [data-theme="dark"] .footer-support-card {
+      background:
+        radial-gradient(circle at 8% 50%, rgba(251, 191, 36, 0.14), transparent 42%),
+        linear-gradient(135deg, #16233a 0%, #0d1628 100%);
+      border-color: #2c4163;
+      box-shadow: 0 16px 34px -14px rgba(0, 0, 0, 0.6);
+    }
+
+    .footer-support-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      max-width: 660px;
+    }
+
+    .footer-coffee-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 13px;
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.34);
+      color: #fbbf24;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .footer-support-copy h3 {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #f8fafc;
+      line-height: 1.3;
+    }
+
+    .footer-support-copy p {
+      margin: 4px 0 0;
+      font-size: 13.5px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    .footer-support-copy strong {
+      color: #f8fafc;
+      font-weight: 600;
+    }
+
+    .footer-x-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 42px;
+      padding: 0 20px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: #0f172a;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+      transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
+    }
+
+    .footer-x-btn:hover {
+      background: #f1f5f9;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 20px -4px rgba(0, 0, 0, 0.35);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 28px 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .footer-brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .footer-about p {
+      margin: 10px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+      max-width: 360px;
+      line-height: 1.55;
+    }
+
+    .footer-col h4 {
+      margin: 0 0 11px;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.055em;
+      color: var(--text-subtle);
+    }
+
+    .footer-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer-list a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .footer-list a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .footer-schedule-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .footer-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+      flex-shrink: 0;
+    }
+
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      font-size: 12.5px;
+      color: var(--text-subtle);
+    }
+
+    .footer-bottom a {
+      color: var(--text-muted);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .footer-bottom a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 920px) {
+      .hero-card {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-stats {
+        width: 100%;
+      }
+
       .filters-grid {
         grid-template-columns: 1fr;
       }
 
       .multi-panel {
         min-width: 100%;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .footer-support-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+      }
+
+      .footer-x-btn {
+        width: 100%;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .hdr-schedule {
+        display: none;
+      }
+
+      .brand-text p {
+        display: none;
       }
     }
 
@@ -677,41 +1462,105 @@
       .jobs-grid {
         grid-template-columns: 1fr;
       }
+
+      .hdr-applied-label {
+        display: none;
+      }
+
+      .card-actions {
+        flex-direction: column;
+      }
+
+      .tick-control,
+      .apply-btn {
+        width: 100%;
+      }
     }
   </style>
 </head>
 <body>
+  <!-- Sticky Glass Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="./" class="brand">
-        <div class="brand-mark">FS</div>
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
         <div class="brand-text">
-          <h1>FreshStack</h1>
+          <div class="brand-title-row">
+            <h1>FreshStack</h1>
+            <span class="brand-beta">Live Board</span>
+          </div>
           <p>Multi-Stack Tech Jobs &bull; Direct Official Links</p>
         </div>
       </a>
-      <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle dark mode">
-        <span id="themeIcon">🌙</span>
-        <span id="themeLabel">Dark</span>
-      </button>
+
+      <div class="header-actions">
+        <div class="hdr-pill hdr-schedule" title="Refreshes automatically twice daily">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>11 AM &amp; 7 PM IST</span>
+        </div>
+
+        <button type="button" class="hdr-pill hdr-applied-btn" id="hdrAppliedBtn" title="View jobs you applied to">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span class="hdr-applied-label">Applied</span>
+          <span id="hdrAppliedCount">0</span>
+        </button>
+
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle dark mode">
+          <span id="themeIcon" aria-hidden="true"></span>
+          <span id="themeLabel">Dark</span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main class="container">
-    <!-- Visible twice-daily update schedule notice -->
-    <section class="notice-banner" aria-label="Update schedule notice">
-      <div class="notice-main">
-        <span class="pulse-dot" aria-hidden="true"></span>
-        <span>Note: This job list is updated 2 times a day at 11:00 AM and 7:00 PM IST.</span>
+    <!-- Hero Overview + Visible Twice-Daily Notice + Live Counters -->
+    <section class="hero-card" aria-label="Job board overview and update schedule">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Note: This list is updated 2 times a day at 11:00 AM and 7:00 PM IST</span>
+        </div>
+        <h2>Discover Fresh Tech Openings Across India &amp; Remote</h2>
+        <p></p>
+        <div class="hero-meta-row">
+          <span class="hero-meta-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span id="lastUpdatedText">Last updated: Loading...</span>
+          </span>
+          <span class="hero-meta-item" id="nextUpdateText">Next update: Calculating...</span>
+        </div>
       </div>
-      <div class="notice-meta">
-        <span id="lastUpdatedText">Last updated: Loading...</span>
-        <span id="nextUpdateText">Next update: Calculating...</span>
+
+      <div class="hero-stats" aria-label="Quick stats">
+        <div class="stat-tile">
+          <span class="stat-num" id="statTotal">0</span>
+          <span class="stat-label">Active Jobs</span>
+        </div>
+        <div class="stat-tile">
+          <span class="stat-num" id="statToday">0</span>
+          <span class="stat-label">Posted Today</span>
+        </div>
+        <div class="stat-tile stat-green">
+          <span class="stat-num" id="statApplied">0</span>
+          <span class="stat-label">Applied</span>
+        </div>
       </div>
     </section>
 
     <div class="preview-banner" id="previewBanner">
-      Preview mode: showing sample listings because <code>jobs.json</code> could not be fetched directly. Deploy on Cloudflare Pages or run <code>python -m http.server</code> to load your live <code>jobs.json</code>.
+      Preview mode: showing sample listings because <code>jobs.json</code> could not be fetched directly. Deploy on Cloudflare Pages or run <code>python -m http.server 8000</code> to load your live <code>jobs.json</code>.
     </div>
 
     <!-- 3 Filters -->
@@ -741,7 +1590,9 @@
             aria-controls="stackPanel"
           >
             <span id="stackTriggerText">All Languages &amp; Roles</span>
-            <span aria-hidden="true">▾</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
           </button>
           <div id="stackPanel" class="multi-panel" role="dialog" aria-label="Select languages and roles">
             <div id="stackOptions"></div>
@@ -764,14 +1615,21 @@
       <div class="active-chips" id="activeChips"></div>
     </section>
 
-    <div class="results-bar">
+    <div class="results-bar" id="resultsAnchor">
       <div>Showing <strong id="shownCount">0</strong> of <strong id="totalCount">0</strong> matching jobs</div>
-      <div class="sort-wrap">
-        <label for="sortSelect">Sort:</label>
-        <select id="sortSelect" class="sort-select">
-          <option value="newest">Newest Posted First</option>
-          <option value="oldest">Oldest Posted First</option>
-        </select>
+      <div class="results-controls">
+        <div class="status-pills" role="group" aria-label="Filter by application status">
+          <button type="button" class="status-pill active" data-status="all" aria-pressed="true">All</button>
+          <button type="button" class="status-pill" data-status="not_applied" aria-pressed="false">Not Applied</button>
+          <button type="button" class="status-pill" data-status="applied" aria-pressed="false" id="appliedPill">Applied (0)</button>
+        </div>
+        <div class="sort-wrap">
+          <label for="sortSelect">Sort:</label>
+          <select id="sortSelect" class="sort-select">
+            <option value="newest">Newest Posted First</option>
+            <option value="oldest">Oldest Posted First</option>
+          </select>
+        </div>
       </div>
     </div>
 
@@ -782,12 +1640,89 @@
     </div>
   </main>
 
-  <footer class="container">
-    <div>
-      <strong>FreshStack</strong> — Updated automatically at <strong>11:00 AM &amp; 7:00 PM IST</strong>. Every link opens the original employer/job board listing directly.
+  <!-- Unified Full-Width Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- Dark-Slate Support Card -->
+      <div class="footer-support-card">
+        <div class="footer-support-left">
+          <div class="footer-coffee-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+              <line x1="6" y1="1" x2="6" y2="4"></line>
+              <line x1="10" y1="1" x2="10" y2="4"></line>
+              <line x1="14" y1="1" x2="14" y2="4"></line>
+            </svg>
+          </div>
+          <div class="footer-support-copy">
+            <h3>Find FreshStack helpful? Skip the coffee &amp; support for free</h3>
+            <p>No ads, no paywalls, and no sign-ups. To support future updates or suggest new roles and cities, just follow <strong>@NikLearning</strong> on X.</p>
+          </div>
+        </div>
+
+        <a
+          href="https://x.com/NikLearning"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-x-btn"
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+          </svg>
+          <span>Follow @NikLearning</span>
+        </a>
+      </div>
+
+      <!-- 3-Column Footer Grid -->
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="./" class="footer-brand">
+            <span class="footer-brand-mark" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </span>
+            <span>FreshStack</span>
+          </a>
+          <p>Fresh tech job openings across languages, frameworks, and Indian cities plus remote. Every listing links straight to the original LinkedIn or Naukri post.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Refresh Schedule</h4>
+          <ul class="footer-list">
+            <li><span class="footer-schedule-pill"><span class="footer-dot" aria-hidden="true"></span>11:00 AM IST — Morning Drop</span></li>
+            <li><span class="footer-schedule-pill"><span class="footer-dot" aria-hidden="true"></span>7:00 PM IST — Evening Drop</span></li>
+            <li>Direct official job board links</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-list">
+            <li><a href="#resultsAnchor">Browse Latest Jobs</a></li>
+            <li><a href="#">Back to Top</a></li>
+            <li><a href="https://x.com/NikLearning" target="_blank" rel="noopener noreferrer">Support (@NikLearning)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="footer-bottom">
+        <div>&copy; 2026 FreshStack &bull; Built by <a href="https://x.com/NikLearning" target="_blank" rel="noopener noreferrer">Nik (@NikLearning)</a></div>
+        
+      </div>
     </div>
-    <div>No logins, no tracking, zero stored personal data.</div>
   </footer>
+
+  <!-- Toast with Undo on accidental auto-mark -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toastText"></span>
+    <button type="button" class="toast-action" id="toastUndoBtn" style="display: none;">Undo</button>
+    <button type="button" class="toast-close" id="toastCloseBtn" aria-label="Dismiss">&times;</button>
+  </div>
 
   <script>
     const STACK_GROUPS = [
@@ -807,11 +1742,26 @@
 
     const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     const PAGE_SIZE = 18;
+    const APPLIED_STORAGE_KEY = 'freshstack-applied-jobs-v1';
+
+    const ICONS = {
+      sun: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>',
+      moon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>',
+      calendar: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>',
+      pin: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>',
+      globe: '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>',
+      check: '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>',
+      ext: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>'
+    };
 
     let allJobs = [];
     let filteredJobs = [];
     let visibleCount = PAGE_SIZE;
+    let statusFilter = 'all'; // 'all' | 'not_applied' | 'applied'
     const selectedStacks = new Set();
+    let appliedMap = loadAppliedMap();
+    let toastTimer = null;
+    let toastUndoKey = null;
 
     // Security helpers: sanitize all scraped content & URLs
     function escapeHtml(value) {
@@ -829,6 +1779,205 @@
         return (parsed.protocol === 'https:' || parsed.protocol === 'http:') ? parsed.href : '#';
       } catch {
         return '#';
+      }
+    }
+
+    // Stable per-job key across twice-daily jobs.json refreshes
+    function getJobKey(rawUrl) {
+      const safe = safeHttpUrl(rawUrl);
+      if (safe === '#') return '';
+      try {
+        const parsed = new URL(safe);
+        parsed.hash = '';
+        for (const param of Array.from(parsed.searchParams.keys())) {
+          if (/^(utm_|refId|trackingId|trk)/i.test(param)) {
+            parsed.searchParams.delete(param);
+          }
+        }
+        parsed.searchParams.sort();
+        if (parsed.pathname.length > 1 && parsed.pathname.endsWith('/')) {
+          parsed.pathname = parsed.pathname.slice(0, -1);
+        }
+        return parsed.href;
+      } catch {
+        return safe;
+      }
+    }
+
+    function getCompanyInitials(company) {
+      const cleaned = String(company || '')
+        .replace(/\b(pvt|private|ltd|limited|inc|llc|llp|corp|corporation|india|technologies|technology|tech|solutions|systems|services)\b/gi, '')
+        .replace(/[^a-zA-Z0-9\s]/g, ' ')
+        .trim();
+      const source = cleaned || String(company || 'JB').replace(/[^a-zA-Z0-9\s]/g, ' ').trim();
+      const parts = source.split(/\s+/).filter(Boolean);
+      if (parts.length >= 2) return (parts[0][0] + parts[1][0]).toUpperCase();
+      if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+      return 'JB';
+    }
+
+    function getAvatarClass(company) {
+      const str = String(company || '');
+      let hash = 0;
+      for (let i = 0; i < str.length; i++) {
+        hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
+      }
+      return `av-${hash % 6}`;
+    }
+
+    function getSourceClass(source) {
+      const s = String(source || '').toLowerCase();
+      if (s.includes('linkedin')) return 'linkedin';
+      if (s.includes('naukri')) return 'naukri';
+      return '';
+    }
+
+    // Per-user localStorage persistence (no database)
+    function loadAppliedMap() {
+      try {
+        const raw = localStorage.getItem(APPLIED_STORAGE_KEY);
+        if (!raw) return {};
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return {};
+        return parsed;
+      } catch {
+        return {};
+      }
+    }
+
+    function saveAppliedMap() {
+      try {
+        localStorage.setItem(APPLIED_STORAGE_KEY, JSON.stringify(appliedMap));
+        return true;
+      } catch {
+        showToast('Could not save in browser storage (private mode or storage full).');
+        return false;
+      }
+    }
+
+    function isJobApplied(jobKey) {
+      return Boolean(jobKey && Object.prototype.hasOwnProperty.call(appliedMap, jobKey));
+    }
+
+    function findJobByKey(jobKey) {
+      return allJobs.find(j => j._key === jobKey) || null;
+    }
+
+    function findCardElement(jobKey) {
+      const cards = document.querySelectorAll('#jobsGrid .job-card');
+      for (const card of cards) {
+        if (card.dataset.cardKey === jobKey) return card;
+      }
+      return null;
+    }
+
+    function setAppliedState(jobKey, applied) {
+      if (!jobKey) return false;
+      if (applied) {
+        const job = findJobByKey(jobKey);
+        appliedMap[jobKey] = {
+          appliedAt: getIstTodayYmd(),
+          title: job?.title || '',
+          company: job?.company || ''
+        };
+      } else {
+        delete appliedMap[jobKey];
+      }
+      return saveAppliedMap();
+    }
+
+    // Update a single card in-place so auto-marked cards stay visible for quick Undo
+    function patchCardUI(card, jobKey) {
+      if (!card) return;
+      const entry = isJobApplied(jobKey) ? appliedMap[jobKey] : null;
+      const isApplied = Boolean(entry);
+      const shortDate = entry && entry.appliedAt ? formatShortDate(entry.appliedAt) : '';
+
+      card.classList.toggle('applied', isApplied);
+
+      const badges = card.querySelector('.card-badges');
+      if (badges) {
+        let pill = badges.querySelector('.applied-pill');
+        if (isApplied && !pill) {
+          pill = document.createElement('span');
+          pill.className = 'applied-pill';
+          pill.innerHTML = `${ICONS.check} Applied`;
+          badges.appendChild(pill);
+        } else if (!isApplied && pill) {
+          pill.remove();
+        }
+      }
+
+      const postedRow = card.querySelector('.posted-row');
+      if (postedRow) {
+        let dateNote = postedRow.querySelector('.applied-date-note');
+        if (isApplied && shortDate) {
+          if (!dateNote) {
+            dateNote = document.createElement('span');
+            dateNote.className = 'applied-date-note';
+            postedRow.appendChild(dateNote);
+          }
+          dateNote.innerHTML = `${ICONS.check} Applied ${escapeHtml(shortDate)}`;
+        } else if (dateNote) {
+          dateNote.remove();
+        }
+      }
+
+      const tickLabel = card.querySelector('.tick-control');
+      const tickInput = card.querySelector('.tick-input');
+      const tickText = card.querySelector('.tick-text');
+      if (tickLabel && tickInput && tickText) {
+        tickInput.checked = isApplied;
+        tickLabel.classList.toggle('is-checked', isApplied);
+        tickText.textContent = isApplied ? 'Applied' : 'Mark applied';
+      }
+
+      const applyBtn = card.querySelector('.apply-btn');
+      if (applyBtn) {
+        applyBtn.classList.toggle('is-reopen', isApplied);
+        const btnLabel = applyBtn.querySelector('.apply-btn-label');
+        if (btnLabel) btnLabel.textContent = isApplied ? 'Open Again' : 'Open & Apply';
+      }
+    }
+
+    function autoMarkFromApplyLink(jobKey) {
+      if (!jobKey || isJobApplied(jobKey)) return;
+      if (setAppliedState(jobKey, true)) {
+        const card = findCardElement(jobKey);
+        patchCardUI(card, jobKey);
+        updateCounters();
+        showToast('Auto-marked as applied — clicked by mistake?', jobKey);
+      }
+    }
+
+    function updateCounters() {
+      const visibleApplied = allJobs.filter(j => isJobApplied(j._key)).length;
+      const postedToday = allJobs.filter(j => getPostedInfo(j.date_posted).relative === 'Today').length;
+
+      document.getElementById('statTotal').textContent = String(allJobs.length);
+      document.getElementById('statToday').textContent = String(postedToday);
+      document.getElementById('statApplied').textContent = String(visibleApplied);
+      document.getElementById('hdrAppliedCount').textContent = String(visibleApplied);
+      document.getElementById('appliedPill').textContent = `Applied (${visibleApplied})`;
+    }
+
+    function showToast(message, undoJobKey = null) {
+      const toast = document.getElementById('toast');
+      const undoBtn = document.getElementById('toastUndoBtn');
+      document.getElementById('toastText').textContent = message;
+      toastUndoKey = undoJobKey;
+      undoBtn.style.display = undoJobKey ? 'inline-block' : 'none';
+      toast.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideToast, undoJobKey ? 7000 : 3000);
+    }
+
+    function hideToast() {
+      document.getElementById('toast').classList.remove('show');
+      toastUndoKey = null;
+      if (toastTimer) {
+        clearTimeout(toastTimer);
+        toastTimer = null;
       }
     }
 
@@ -859,22 +2008,24 @@
       const y = Number(match[1]);
       const m = Number(match[2]);
       const d = Number(match[3]);
+      if (m < 1 || m > 12 || d < 1 || d > 31) return null;
       return {
         y, m, d,
         utcDay: Math.floor(Date.UTC(y, m - 1, d) / 86400000)
       };
     }
 
+    function formatShortDate(ymd) {
+      const parsed = parseYmd(ymd);
+      if (!parsed) return '';
+      return `${String(parsed.d).padStart(2, '0')} ${MONTHS[parsed.m - 1]}`;
+    }
+
     function getPostedInfo(dateStr) {
       const parsed = parseYmd(dateStr);
       const today = parseYmd(getIstTodayYmd());
       if (!parsed || !today) {
-        return {
-          relative: 'Date N/A',
-          exact: 'Not listed',
-          badgeClass: 'older',
-          sortVal: 0
-        };
+        return { relative: 'Date N/A', exact: 'Not listed', badgeClass: 'older', sortVal: 0 };
       }
       const exact = `${String(parsed.d).padStart(2, '0')} ${MONTHS[parsed.m - 1]} ${parsed.y}`;
       const diff = today.utcDay - parsed.utcDay;
@@ -904,7 +2055,7 @@
       const h = Math.floor(diffMins / 60);
       const m = diffMins % 60;
       const inText = h > 0 ? `${h}h ${m}m` : `${m}m`;
-      document.getElementById('nextUpdateText').textContent = `Next update: ${next.label} (in ${inText})`;
+      document.getElementById('nextUpdateText').innerHTML = `Next refresh: <strong>${next.label}</strong> (in ${inText})`;
     }
 
     // Fallback sample listings for local double-click preview (file://)
@@ -918,7 +2069,7 @@
           source: 'LinkedIn',
           date_posted: offsetYmd(0),
           tags: ['Full Stack', 'Node.js', 'React', 'JavaScript', 'TypeScript', 'AWS / Docker'],
-          url: 'https://www.linkedin.com/jobs/'
+          url: 'https://www.linkedin.com/jobs/view/sample-1/'
         },
         {
           title: 'Python / FastAPI Backend Engineer',
@@ -928,7 +2079,7 @@
           source: 'Naukri',
           date_posted: offsetYmd(0),
           tags: ['Backend', 'Python', 'Django / FastAPI', 'SQL / Databases', 'AWS / Docker'],
-          url: 'https://www.naukri.com/'
+          url: 'https://www.naukri.com/job-listings-sample-2'
         },
         {
           title: 'Vue.js & Frontend Developer',
@@ -938,7 +2089,7 @@
           source: 'Naukri',
           date_posted: offsetYmd(-1),
           tags: ['Frontend', 'Vue.js', 'JavaScript', 'TypeScript'],
-          url: 'https://www.naukri.com/'
+          url: 'https://www.naukri.com/job-listings-sample-3'
         },
         {
           title: 'Java Spring Boot Microservices Developer',
@@ -948,7 +2099,7 @@
           source: 'LinkedIn',
           date_posted: offsetYmd(-2),
           tags: ['Backend', 'Java', 'Spring Boot', 'SQL / Databases'],
-          url: 'https://www.linkedin.com/jobs/'
+          url: 'https://www.linkedin.com/jobs/view/sample-4/'
         },
         {
           title: 'Flutter Mobile App Developer',
@@ -958,7 +2109,7 @@
           source: 'LinkedIn',
           date_posted: offsetYmd(-3),
           tags: ['Mobile', 'Flutter'],
-          url: 'https://www.linkedin.com/jobs/'
+          url: 'https://www.linkedin.com/jobs/view/sample-5/'
         },
         {
           title: 'QA Automation Engineer (Playwright / Python)',
@@ -968,7 +2119,7 @@
           source: 'Naukri',
           date_posted: offsetYmd(-5),
           tags: ['QA / Testing', 'Python', 'JavaScript'],
-          url: 'https://www.naukri.com/'
+          url: 'https://www.naukri.com/job-listings-sample-6'
         }
       ];
     }
@@ -1041,15 +2192,11 @@
       const query = document.getElementById('titleFilter').value.trim();
       const locVal = document.getElementById('locationFilter').value;
 
-      if (query) {
-        chips.push({ label: `Title: "${query}"`, action: 'title' });
-      }
-      for (const st of selectedStacks) {
-        chips.push({ label: st, action: 'stack', value: st });
-      }
-      if (locVal) {
-        chips.push({ label: locVal === '__REMOTE__' ? 'Location: Remote' : `Location: ${locVal}`, action: 'location' });
-      }
+      if (query) chips.push({ label: `Title: "${query}"`, action: 'title' });
+      for (const st of selectedStacks) chips.push({ label: st, action: 'stack', value: st });
+      if (locVal) chips.push({ label: locVal === '__REMOTE__' ? 'Location: Remote' : `Location: ${locVal}`, action: 'location' });
+      if (statusFilter === 'applied') chips.push({ label: 'Status: Applied', action: 'status' });
+      else if (statusFilter === 'not_applied') chips.push({ label: 'Status: Not Applied', action: 'status' });
 
       if (chips.length === 0) {
         wrap.innerHTML = '';
@@ -1064,19 +2211,25 @@
       `).join('') + `<button type="button" class="btn-link" id="resetAllBtn">Clear all</button>`;
     }
 
+    function syncStatusPills() {
+      document.querySelectorAll('.status-pill').forEach(pill => {
+        const isActive = pill.dataset.status === statusFilter;
+        pill.classList.toggle('active', isActive);
+        pill.setAttribute('aria-pressed', String(isActive));
+      });
+    }
+
     function applyFilters() {
       const query = document.getElementById('titleFilter').value.trim().toLowerCase();
       const locVal = document.getElementById('locationFilter').value;
       const sortOrder = document.getElementById('sortSelect').value;
 
       filteredJobs = allJobs.filter(job => {
-        // 1. Job title / company / stack search
         if (query) {
           const haystack = `${job.title || ''} ${job.company || ''} ${(job.tags || []).join(' ')}`.toLowerCase();
           if (!haystack.includes(query)) return false;
         }
 
-        // 2. Tech stack & role multi-select (OR match within selected tags)
         if (selectedStacks.size > 0) {
           const jobTags = new Set(job.tags || []);
           const fallbackText = `${job.title || ''} ${(job.tags || []).join(' ')}`.toLowerCase();
@@ -1087,12 +2240,15 @@
           if (!matched) return false;
         }
 
-        // 3. Location filter
         if (locVal === '__REMOTE__') {
           if (!job.is_remote) return false;
         } else if (locVal) {
           if ((job.location || '').trim() !== locVal) return false;
         }
+
+        const applied = isJobApplied(job._key);
+        if (statusFilter === 'applied' && !applied) return false;
+        if (statusFilter === 'not_applied' && applied) return false;
 
         return true;
       });
@@ -1103,6 +2259,7 @@
         return sortOrder === 'oldest' ? av - bv : bv - av;
       });
 
+      syncStatusPills();
       renderActiveChips();
       renderJobs();
     }
@@ -1114,10 +2271,13 @@
       document.getElementById('totalCount').textContent = String(filteredJobs.length);
 
       if (slice.length === 0) {
+        const emptyHint = statusFilter === 'applied'
+          ? 'Click Open & Apply on any listing (or tick Mark applied) to track it here.'
+          : 'Try clearing one of the filters or switching location to All Locations.';
         grid.innerHTML = `
           <div class="empty-state">
             <h3>No matching jobs found</h3>
-            <p>Try clearing one of the filters or switching location to All Locations.</p>
+            <p>${escapeHtml(emptyHint)}</p>
           </div>
         `;
         document.getElementById('loadMoreWrap').style.display = 'none';
@@ -1126,39 +2286,81 @@
 
       grid.innerHTML = slice.map(job => {
         const posted = getPostedInfo(job.date_posted);
-        const tags = (job.tags || []).slice(0, 5);
+        const allTags = Array.isArray(job.tags) ? job.tags : [];
+        const visibleTags = allTags.slice(0, 5);
+        const extraTags = allTags.slice(5);
         const applyHref = safeHttpUrl(job.url);
+        const key = job._key;
+        const appliedEntry = isJobApplied(key) ? appliedMap[key] : null;
+        const isApplied = Boolean(appliedEntry);
+        const appliedShortDate = appliedEntry && appliedEntry.appliedAt
+          ? formatShortDate(appliedEntry.appliedAt)
+          : '';
+        const companyName = job.company || 'Company not listed';
+        const initials = getCompanyInitials(companyName);
+        const avClass = getAvatarClass(companyName);
+        const srcClass = getSourceClass(job.source);
 
         return `
-          <article class="job-card">
-            <div class="card-top">
-              <span class="date-badge ${posted.badgeClass}">
-                📅 ${escapeHtml(posted.relative)}
-              </span>
-              <span class="source-badge">${escapeHtml(job.source || 'Job Board')}</span>
+          <article class="job-card${isApplied ? ' applied' : ''}" data-card-key="${escapeHtml(key)}">
+            <div class="card-header">
+              <div class="company-row">
+                <div class="company-avatar ${avClass}" aria-hidden="true">${escapeHtml(initials)}</div>
+                <div class="company-info">
+                  <p class="job-company" title="${escapeHtml(companyName)}">${escapeHtml(companyName)}</p>
+                  <div class="card-badges">
+                    <span class="date-badge ${posted.badgeClass}">
+                      ${ICONS.calendar} ${escapeHtml(posted.relative)}
+                    </span>
+                    ${isApplied ? `<span class="applied-pill">${ICONS.check} Applied</span>` : ''}
+                  </div>
+                </div>
+              </div>
+              <span class="source-badge ${srcClass}">${escapeHtml(job.source || 'Job Board')}</span>
             </div>
 
-            <div>
-              <h2 class="job-title">${escapeHtml(job.title || 'Untitled Role')}</h2>
-              <p class="job-company">${escapeHtml(job.company || 'Company not listed')}</p>
-            </div>
+            <h2 class="job-title" title="${escapeHtml(job.title || 'Untitled Role')}">${escapeHtml(job.title || 'Untitled Role')}</h2>
 
             <div class="job-meta">
-              <span>📍 ${escapeHtml(job.location || 'Location not listed')}</span>
-              ${job.is_remote ? '<span class="remote-pill">Remote</span>' : ''}
+              <span class="meta-inline">${ICONS.pin} ${escapeHtml(job.location || 'Location not listed')}</span>
+              ${job.is_remote ? `<span class="remote-pill">${ICONS.globe} Remote</span>` : ''}
             </div>
 
-            ${tags.length ? `
+            ${visibleTags.length ? `
               <div class="tags">
-                ${tags.map(t => `<span class="tag">${escapeHtml(t)}</span>`).join('')}
+                ${visibleTags.map(t => `<span class="tag">${escapeHtml(t)}</span>`).join('')}
+                ${extraTags.length ? `<span class="tag tag-more" title="${escapeHtml(extraTags.join(', '))}">+${extraTags.length}</span>` : ''}
               </div>
             ` : ''}
 
             <div class="card-footer">
-              <div class="posted-exact">Posted: <strong>${escapeHtml(posted.exact)}</strong></div>
-              <a href="${escapeHtml(applyHref)}" target="_blank" rel="noopener noreferrer" class="apply-btn">
-                Open &amp; Apply ↗
-              </a>
+              <div class="posted-row">
+                <span>Posted: <strong>${escapeHtml(posted.exact)}</strong></span>
+                ${isApplied && appliedShortDate
+                  ? `<span class="applied-date-note">${ICONS.check} Applied ${escapeHtml(appliedShortDate)}</span>`
+                  : ''}
+              </div>
+              <div class="card-actions">
+                <label class="tick-control${isApplied ? ' is-checked' : ''}">
+                  <input
+                    type="checkbox"
+                    class="tick-input"
+                    data-job-key="${escapeHtml(key)}"
+                    ${isApplied ? 'checked' : ''}
+                  />
+                  <span class="tick-text">${isApplied ? 'Applied' : 'Mark applied'}</span>
+                </label>
+                <a
+                  href="${escapeHtml(applyHref)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="apply-btn${isApplied ? ' is-reopen' : ''}"
+                  data-open-job-key="${escapeHtml(key)}"
+                >
+                  <span class="apply-btn-label">${isApplied ? 'Open Again' : 'Open & Apply'}</span>
+                  ${ICONS.ext}
+                </a>
+              </div>
             </div>
           </article>
         `;
@@ -1177,6 +2379,7 @@
     function clearAllFilters() {
       document.getElementById('titleFilter').value = '';
       document.getElementById('locationFilter').value = '';
+      statusFilter = 'all';
       selectedStacks.clear();
       document.querySelectorAll('#stackOptions input[type="checkbox"]').forEach(cb => { cb.checked = false; });
       syncStackTriggerLabel();
@@ -1200,9 +2403,82 @@
         applyFilters();
       });
 
+      document.querySelectorAll('.status-pill').forEach(pill => {
+        pill.addEventListener('click', () => {
+          statusFilter = pill.dataset.status || 'all';
+          visibleCount = PAGE_SIZE;
+          applyFilters();
+        });
+      });
+
+      // Header Applied shortcut jumps to applied filter & scrolls to results
+      document.getElementById('hdrAppliedBtn').addEventListener('click', () => {
+        statusFilter = statusFilter === 'applied' ? 'all' : 'applied';
+        visibleCount = PAGE_SIZE;
+        applyFilters();
+        document.getElementById('resultsAnchor').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
       document.getElementById('loadMoreBtn').addEventListener('click', () => {
         visibleCount += PAGE_SIZE;
         renderJobs();
+      });
+
+      const grid = document.getElementById('jobsGrid');
+
+      // Manual tick / untick checkbox handler
+      grid.addEventListener('change', (e) => {
+        const cb = e.target.closest('input.tick-input[data-job-key]');
+        if (!cb) return;
+        const key = cb.dataset.jobKey;
+        const nextApplied = cb.checked;
+        if (setAppliedState(key, nextApplied)) {
+          updateCounters();
+          showToast(nextApplied ? 'Marked as applied.' : 'Unmarked — removed applied highlight.');
+          applyFilters();
+        } else {
+          cb.checked = !nextApplied;
+        }
+      });
+
+      // Auto-mark on Open & Apply (left-click)
+      grid.addEventListener('click', (e) => {
+        const openLink = e.target.closest('a[data-open-job-key]');
+        if (openLink) {
+          autoMarkFromApplyLink(openLink.dataset.openJobKey);
+        }
+      });
+
+      // Auto-mark on Open & Apply (middle-click opening in background tab)
+      grid.addEventListener('auxclick', (e) => {
+        if (e.button !== 1) return;
+        const openLink = e.target.closest('a[data-open-job-key]');
+        if (openLink) {
+          autoMarkFromApplyLink(openLink.dataset.openJobKey);
+        }
+      });
+
+      // Toast Undo action
+      document.getElementById('toastUndoBtn').addEventListener('click', () => {
+        if (!toastUndoKey) return;
+        const key = toastUndoKey;
+        hideToast();
+        setAppliedState(key, false);
+        updateCounters();
+        const card = findCardElement(key);
+        if (statusFilter === 'applied') applyFilters();
+        else patchCardUI(card, key);
+        showToast('Undone — job unmarked.');
+      });
+      document.getElementById('toastCloseBtn').addEventListener('click', hideToast);
+
+      // Sync applied marks across multiple open tabs on the same browser
+      window.addEventListener('storage', (e) => {
+        if (e.key === APPLIED_STORAGE_KEY) {
+          appliedMap = loadAppliedMap();
+          updateCounters();
+          applyFilters();
+        }
       });
 
       const trigger = document.getElementById('stackTrigger');
@@ -1230,7 +2506,10 @@
       });
 
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') setPanel(false);
+        if (e.key === 'Escape') {
+          setPanel(false);
+          hideToast();
+        }
       });
 
       document.getElementById('activeChips').addEventListener('click', (e) => {
@@ -1243,6 +2522,7 @@
         const action = btn.dataset.action;
         if (action === 'title') document.getElementById('titleFilter').value = '';
         if (action === 'location') document.getElementById('locationFilter').value = '';
+        if (action === 'status') statusFilter = 'all';
         if (action === 'stack') {
           const val = btn.dataset.value;
           selectedStacks.delete(val);
@@ -1255,11 +2535,11 @@
         applyFilters();
       });
 
-      // Theme toggle
+      // Theme toggle with crisp SVG icons
       const themeBtn = document.getElementById('themeToggle');
       function applyTheme(theme) {
         document.documentElement.setAttribute('data-theme', theme);
-        document.getElementById('themeIcon').textContent = theme === 'dark' ? '☀️' : '🌙';
+        document.getElementById('themeIcon').innerHTML = theme === 'dark' ? ICONS.sun : ICONS.moon;
         document.getElementById('themeLabel').textContent = theme === 'dark' ? 'Light' : 'Dark';
         try { localStorage.setItem('freshstack-theme', theme); } catch {}
       }
@@ -1282,16 +2562,23 @@
         const res = await fetch(`./jobs.json?v=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
-        allJobs = Array.isArray(data.jobs) ? data.jobs : [];
+        allJobs = (Array.isArray(data.jobs) ? data.jobs : []).map(job => ({
+          ...job,
+          _key: getJobKey(job.url)
+        }));
         const updatedText = data.meta?.updated_at_ist || 'Not yet updated';
-        document.getElementById('lastUpdatedText').textContent = `Last updated: ${updatedText}`;
+        document.getElementById('lastUpdatedText').innerHTML = `Last updated: <strong>${escapeHtml(updatedText)}</strong>`;
       } catch {
-        allJobs = getSampleJobs();
+        allJobs = getSampleJobs().map(job => ({
+          ...job,
+          _key: getJobKey(job.url)
+        }));
         document.getElementById('previewBanner').style.display = 'block';
-        document.getElementById('lastUpdatedText').textContent = 'Last updated: Sample preview';
+        document.getElementById('lastUpdatedText').innerHTML = 'Last updated: <strong>Sample preview</strong>';
       }
 
       buildLocationOptions();
+      updateCounters();
       applyFilters();
     }
 
