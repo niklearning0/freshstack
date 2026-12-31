@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at_ist": "31 Dec 2026, 11:51 AM IST",
+    "updated_at_ist": "31 Dec 2026, 07:56 PM IST",
     "schedule_note": "Updated 2 times daily at 11:00 AM and 7:00 PM IST.",
-    "total_jobs": 1237
+    "total_jobs": 1322
   },
   "jobs": [
     {
@@ -248,6 +248,1095 @@
       "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-lagozon-technologies-noida-gurugram-delhi-ncr-2-to-4-years-311226007299"
     },
     {
+      "title": "Python Fullstack Developer",
+      "company": "Infosys",
+      "location": "Ahmedabad, Hyderabad, Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "Python",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-python-fullstack-developer-infosys-hyderabad-pune-ahmedabad-0-to-2-years-291226024140"
+    },
+    {
+      "title": "Aws Devops Engineer-5-9 years",
+      "company": "Infosys",
+      "location": "Bengaluru, Hyderabad, Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-aws-devops-engineer-5-9-years-infosys-hyderabad-chennai-bengaluru-5-to-9-years-301226022059"
+    },
+    {
+      "title": "Sr. Java Full Stack Developer",
+      "company": "PineQ Lab Technology",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504981369"
+    },
+    {
+      "title": "Python Developer with RAG",
+      "company": "SRS Infoway",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Python",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-python-developer-with-rag-srs-infoway-ahmedabad-4-to-7-years-311226919185"
+    },
+    {
+      "title": "ITOM developer",
+      "company": "SRS Infoway",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.naukri.com/job-listings-itom-developer-srs-infoway-ahmedabad-5-to-10-years-311226918861"
+    },
+    {
+      "title": "Technology Lead",
+      "company": "SRS Infoway",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-technology-lead-srs-infoway-ahmedabad-12-to-21-years-311226918787"
+    },
+    {
+      "title": "Java Full Stack Developer",
+      "company": "SRS Infoway",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-full-stack-developer-srs-infoway-ahmedabad-6-to-11-years-311226917949"
+    },
+    {
+      "title": "Smartcomm Developer",
+      "company": "SRS Infoway",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.naukri.com/job-listings-smartcomm-developer-srs-infoway-ahmedabad-3-to-6-years-311226917842"
+    },
+    {
+      "title": "Java Full Stack Developer",
+      "company": "SRS Infoway",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-full-stack-developer-srs-infoway-ahmedabad-7-to-12-years-311226917830"
+    },
+    {
+      "title": "Full Stack Developer - React.js / JavaScript",
+      "company": "Forward Eye Technologies",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "React",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-react-js-javascript-forward-eye-technologies-ahmedabad-3-to-8-years-311226917785"
+    },
+    {
+      "title": "Full Stack .Net Developer",
+      "company": "SRS Infoway",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        ".NET / C#",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-net-developer-srs-infoway-ahmedabad-9-to-14-years-311226917519"
+    },
+    {
+      "title": "Consultant - Sales",
+      "company": "Franchise Alpha",
+      "location": "India",
+      "is_remote": true,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.naukri.com/job-listings-consultant-sales-franchise-alpha-ahmedabad-1-to-5-years-311226916266"
+    },
+    {
+      "title": "Manager - Telesales",
+      "company": "Franchise Alpha",
+      "location": "India",
+      "is_remote": true,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.naukri.com/job-listings-manager-telesales-franchise-alpha-ahmedabad-1-to-5-years-311226916150"
+    },
+    {
+      "title": "Full Stack .Net Developer",
+      "company": "Gateway Group",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        ".NET / C#",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-net-developer-gateway-group-ahmedabad-3-to-6-years-311226014340"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Quicksort Solutions Noida",
+      "location": "Gurugram",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.naukri.com/job-listings-software-engineer-quicksort-solutions-noida-gurugram-3-to-8-years-311226026181"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Quicksort Solutions Noida",
+      "location": "Gurugram",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.naukri.com/job-listings-software-engineer-quicksort-solutions-noida-gurugram-4-to-9-years-311226026116"
+    },
+    {
+      "title": "React JS Developer",
+      "company": "SAG Infotech",
+      "location": "Jaipur",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.naukri.com/job-listings-react-js-developer-sag-infotech-jaipur-2-to-5-years-311226024925"
+    },
+    {
+      "title": "Java Full Stack Developer-React/React.js",
+      "company": "Technodeed It Services",
+      "location": "Hyderabad, Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Java"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-full-stack-developer-react-react-js-technodeed-it-services-hyderabad-bengaluru-7-to-12-years-311226021035"
+    },
+    {
+      "title": "Full Stack Java Developer - React.js / JavaScript",
+      "company": "Forward Eye Technologies",
+      "location": "Noida",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Java"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-java-developer-react-js-javascript-forward-eye-technologies-noida-4-to-9-years-311226918535"
+    },
+    {
+      "title": "Full Stack Developer - Python / React.js",
+      "company": "Forward Eye Technologies",
+      "location": "Noida",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Python"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-python-react-js-forward-eye-technologies-noida-2-to-4-years-311226918288"
+    },
+    {
+      "title": "Full Stack Java Developer - React.js/Spring Boot",
+      "company": "Forward Eye Technologies",
+      "location": "Noida",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-java-developer-react-js-spring-boot-forward-eye-technologies-noida-7-to-12-years-311226918258"
+    },
+    {
+      "title": "Full Stack Developer - Python/React.js",
+      "company": "Forward Eye Technologies",
+      "location": "Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Python"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-python-react-js-forward-eye-technologies-pune-2-to-4-years-311226918253"
+    },
+    {
+      "title": "Full Stack Developer - Java/React.js",
+      "company": "Forward Eye Technologies",
+      "location": "Noida",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Java"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-java-react-js-forward-eye-technologies-noida-8-to-9-years-311226918247"
+    },
+    {
+      "title": "Full Stack Java Developer - React.js/Javascript",
+      "company": "Forward Eye Technologies",
+      "location": "Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Java"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-java-developer-react-js-javascript-forward-eye-technologies-pune-2-to-5-years-311226918034"
+    },
+    {
+      "title": "Full Stack Java Developer - React.js/Spring Boot",
+      "company": "Forward Eye Technologies",
+      "location": "Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "React",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-java-developer-react-js-spring-boot-forward-eye-technologies-pune-2-to-5-years-311226918036"
+    },
+    {
+      "title": "Full Stack Java Developer - React.js / Spring Boot",
+      "company": "Forward Eye Technologies",
+      "location": "Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "React",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-java-developer-react-js-spring-boot-forward-eye-technologies-pune-7-to-12-years-311226918032"
+    },
+    {
+      "title": "Interesting Job Opportunity: Senior Software Development Engineer - Backend",
+      "company": "Hitya Global",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Backend",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507537644"
+    },
+    {
+      "title": "Lead Analytics Engineer - Medallion and Banking NBFC",
+      "company": "Intelli Search Services",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-lead-analytics-engineer-medallion-and-banking-nbfc-intelli-search-services-bengaluru-6-to-10-years-191226014179"
+    },
+    {
+      "title": "Python Test Automation (Big Data, PySpark) ||  Bangalore @Socgen - F2F",
+      "company": "Coforge",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-python-test-automation-big-data-pyspark-bangalore-socgen-f2f-coforge-bengaluru-4-to-8-years-311226026236"
+    },
+    {
+      "title": "Lead AI Backend Developer",
+      "company": "Adnet Global",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Backend",
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-lead-ai-backend-developer-adnet-global-bengaluru-8-to-13-years-290726011374"
+    },
+    {
+      "title": "Python",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-python-srs-infoway-bengaluru-5-to-10-years-311226918299"
+    },
+    {
+      "title": "Ml Engineer",
+      "company": "SRS Infoway",
+      "location": "India",
+      "is_remote": true,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-ml-engineer-srs-infoway-bengaluru-1-to-6-years-311226917978"
+    },
+    {
+      "title": "Full Stack Developer - React.js/JavaScript",
+      "company": "Forward Eye Technologies",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "React",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-react-js-javascript-forward-eye-technologies-bengaluru-3-to-8-years-311226917859"
+    },
+    {
+      "title": "Artificial Intelligence Engineer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-srs-infoway-bengaluru-5-to-10-years-311226917400"
+    },
+    {
+      "title": "Senior Python Developer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-senior-python-developer-srs-infoway-bengaluru-8-to-13-years-311226917015"
+    },
+    {
+      "title": "Ai Ml Engineer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-ai-ml-engineer-srs-infoway-bengaluru-5-to-7-years-311226916828"
+    },
+    {
+      "title": "Senior AI Developer with Microsoft Foundry, Financial Platform",
+      "company": "Dataart Technologies",
+      "location": "Bengaluru, Riga",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-senior-ai-developer-with-microsoft-foundry-financial-platform-dataart-technologies-india-private-limited-bengaluru-riga-6-to-11-years-311226916680"
+    },
+    {
+      "title": "Software Developer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-software-developer-srs-infoway-bengaluru-7-to-10-years-311226916590"
+    },
+    {
+      "title": "Artificial Intelligence Engineer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-srs-infoway-bengaluru-6-to-11-years-311226916271"
+    },
+    {
+      "title": "Sr Java Full Stack Engineer",
+      "company": "Capco",
+      "location": "Pune City, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4484054731"
+    },
+    {
+      "title": "Backend Developer - Java/Spring Boot",
+      "company": "Forward Eye Technologies",
+      "location": "Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Backend",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.naukri.com/job-listings-backend-developer-java-spring-boot-forward-eye-technologies-pune-1-to-3-years-311226918087"
+    },
+    {
+      "title": "Java/Spring Boot Developer - Backend Technologies",
+      "company": "Forward Eye Technologies",
+      "location": "Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Backend",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-spring-boot-developer-backend-technologies-forward-eye-technologies-pune-1-to-3-years-311226917648"
+    },
+    {
+      "title": "Java Developer - J2EE / Spring Boot",
+      "company": "Forward Eye Technologies",
+      "location": "Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-developer-j2ee-spring-boot-forward-eye-technologies-pune-5-to-10-years-311226917644"
+    },
+    {
+      "title": "Java Developer - Spring Boot/Hibernate",
+      "company": "Forward Eye Technologies",
+      "location": "Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-developer-spring-boot-hibernate-forward-eye-technologies-pune-1-to-6-years-311226917410"
+    },
+    {
+      "title": "Dot Net Developer",
+      "company": "Clover Infotech",
+      "location": "Navi Mumbai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-dot-net-developer-clover-infotech-navi-mumbai-3-to-5-years-201126024069"
+    },
+    {
+      "title": "IBM Data-cap",
+      "company": "SRS Infoway",
+      "location": "Mumbai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-ibm-data-cap-srs-infoway-mumbai-6-to-11-years-311226918064"
+    },
+    {
+      "title": "Facets Full Stack Developer - C# / .Net",
+      "company": "Forward Eye Technologies",
+      "location": "Mumbai, Bengaluru, Delhi / NCR",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-facets-full-stack-developer-c-net-forward-eye-technologies-mumbai-bengaluru-delhi-ncr-9-to-14-years-311226917865"
+    },
+    {
+      "title": "Full Stack Developer - .Net / React.js",
+      "company": "Forward Eye Technologies",
+      "location": "Mumbai, Bengaluru, Delhi / NCR",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "React",
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-net-react-js-forward-eye-technologies-mumbai-bengaluru-delhi-ncr-2-to-4-years-311226917860"
+    },
+    {
+      "title": "Software Developer (Drupal, PHP & WordPress)",
+      "company": "Etech Global Services",
+      "location": "Gandhinagar, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "PHP / Laravel"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505753126"
+    },
+    {
+      "title": "Laravel Developer",
+      "company": "Cittagames",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-laravel-developer-cittagames-ahmedabad-2-to-4-years-311226919787"
+    },
+    {
+      "title": "Java Full Stack Developer- PAN INDIA (0-2 Years Exp)",
+      "company": "Infosys",
+      "location": "Ahmedabad, Kolkata, Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-full-stack-developer-pan-india-0-2-years-exp-infosys-kolkata-pune-ahmedabad-0-to-2-years-291226024124"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Pitney Bowes (PBI)",
+      "location": "Noida",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.naukri.com/job-listings-software-engineer-pitney-bowes-india-pvt-ltd-noida-2-to-4-years-311226502020"
+    },
+    {
+      "title": "Associate Software Developer (Golang)",
+      "company": "FlexTrade",
+      "location": "Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.naukri.com/job-listings-associate-software-developer-golang-flextrade-pune-2-to-4-years-311226501342"
+    },
+    {
+      "title": "Senior App Engineer (Up to 50LPA)",
+      "company": "CodeRound AI",
+      "location": "India",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507566916"
+    },
+    {
+      "title": "Full Stack Developer- GoLang + Flutter | Frontend & Backend Development",
+      "company": "Extreme Networks",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        "Frontend",
+        "Backend",
+        "Mobile",
+        "Go / Golang",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4482511380"
+    },
+    {
+      "title": "AWS DevOps Engineer",
+      "company": "Ecobillz",
+      "location": "Bengaluru, Belagavi",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-aws-devops-engineer-ecobillz-private-limited-bengaluru-belagavi-2-to-4-years-311226919353"
+    },
+    {
+      "title": "Aws Developer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-aws-developer-srs-infoway-bengaluru-8-to-13-years-311226918324"
+    },
+    {
+      "title": "Python Developer + AWS",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "DevOps & Cloud",
+        "Python",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-python-developer-aws-srs-infoway-bengaluru-9-to-14-years-311226917613"
+    },
+    {
+      "title": "Aws backend developer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Backend",
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-aws-backend-developer-srs-infoway-bengaluru-7-to-12-years-311226917206"
+    },
+    {
+      "title": "AWS DevOps & SRE Engineer",
+      "company": "Infosys",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-aws-devops-sre-engineer-infosys-limited-bengaluru-5-to-9-years-311226917009"
+    },
+    {
+      "title": "Aws Developer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-aws-developer-srs-infoway-bengaluru-8-to-10-years-311226916669"
+    },
+    {
+      "title": "Aws Python Developer",
+      "company": "SRS Infoway",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "DevOps & Cloud",
+        "Python",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-aws-python-developer-srs-infoway-bengaluru-7-to-12-years-311226916664"
+    },
+    {
+      "title": "Assistant Manager - AI COE",
+      "company": "Tata Communications",
+      "location": "Delhi, Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498355837"
+    },
+    {
+      "title": "Agentic AI engineer",
+      "company": "Teertham",
+      "location": "Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506716532"
+    },
+    {
+      "title": "Data Scientist - Lead",
+      "company": "LNVS fintech",
+      "location": "New Delhi, Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506714695"
+    },
+    {
+      "title": "Founding Member, Senior Innovation Engineer (Delhi NCR - Hybrid)",
+      "company": "J.S. Held LLC",
+      "location": "Delhi, Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4483572286"
+    },
+    {
+      "title": "Agentic AI Intern",
+      "company": "Primebook",
+      "location": "Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506724099"
+    },
+    {
+      "title": "Data Scientist",
+      "company": "Apidel Technologies",
+      "location": "India",
+      "is_remote": true,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-data-scientist-apidel-technologies-delhi-ncr-5-to-10-years-311226025506"
+    },
+    {
+      "title": "Agentic AI Engineer",
+      "company": "SRS Infoway",
+      "location": "Noida",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-agentic-ai-engineer-srs-infoway-noida-6-to-11-years-311226919261"
+    },
+    {
+      "title": "AI/ML Developer",
+      "company": "Gravia Technologies",
+      "location": "Delhi / NCR, Mumbai, Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-ai-ml-developer-gravia-technologies-mumbai-delhi-ncr-bengaluru-5-to-7-years-311226919238"
+    },
+    {
+      "title": "GEN AI Engineer",
+      "company": "SRS Infoway",
+      "location": "Noida",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-gen-ai-engineer-srs-infoway-noida-5-to-10-years-311226919219"
+    },
+    {
+      "title": "Agentic AI Engineer",
+      "company": "SRS Infoway",
+      "location": "Gurugram",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-agentic-ai-engineer-srs-infoway-gurugram-6-to-11-years-311226918613"
+    },
+    {
+      "title": "GEN AI Engineer",
+      "company": "SRS Infoway",
+      "location": "Gurugram",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-gen-ai-engineer-srs-infoway-gurugram-5-to-10-years-311226918572"
+    },
+    {
+      "title": "AI - Dialogflow Engineer",
+      "company": "SRS Infoway",
+      "location": "Gurugram, India",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-ai-dialogflow-engineer-srs-infoway-gurugram-india-4-to-5-years-311226916314"
+    },
+    {
+      "title": "AI Developer",
+      "company": "SRS Infoway",
+      "location": "Gurugram, India",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-ai-developer-srs-infoway-gurugram-india-5-to-6-years-311226916307"
+    },
+    {
+      "title": "Data Scientist-Artificial Intelligence",
+      "company": "IBM",
+      "location": "Gurugram",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-gurugram-18-to-20-years-311226915538"
+    },
+    {
+      "title": "Engineer - ASC",
+      "company": "Janatics",
+      "location": "Chennai(T Nagar), Sriperumbudur, Sri City",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.naukri.com/job-listings-engineer-asc-janatics-sriperumbudur-sri-city-chennai-0-to-5-years-311226017963"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Newgen",
+      "location": "Chennai, Noida, Mumbai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.naukri.com/job-listings-senior-software-engineer-newgen-software-technologies-ltd-noida-mumbai-chennai-2-to-7-years-311226914292"
+    },
+    {
+      "title": "Openings For Mid Level AI Developer",
+      "company": "Global Healthcare Billing Partners",
+      "location": "Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Data & AI",
+        "QA / Testing"
+      ],
+      "url": "https://www.naukri.com/job-listings-openings-for-mid-level-ai-developer-global-healthcare-billing-partners-chennai-3-to-6-years-201026010762"
+    },
+    {
+      "title": "Agentic QA Engineer - Fresher",
+      "company": "Ysquare Technology",
+      "location": "Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.naukri.com/job-listings-agentic-qa-engineer-fresher-ysquare-technology-chennai-0-to-1-years-311226504436"
+    },
+    {
+      "title": "Lead Engineer/ Senior Lead - Python",
+      "company": "Tiger Analytics",
+      "location": "Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "QA / Testing",
+        "Python"
+      ],
+      "url": "https://www.naukri.com/job-listings-lead-engineer-senior-lead-python-tiger-analytics-chennai-7-to-10-years-311226502191"
+    },
+    {
       "title": "Java Springboot Developer",
       "company": "Infosys",
       "location": "Pune, Kolkata, Bengaluru",
@@ -273,20 +1362,6 @@
         "PHP / Laravel"
       ],
       "url": "https://www.naukri.com/job-listings-java-full-stack-developer-pan-india-0-2-years-exp-infosys-kolkata-pune-ahmedabad-0-to-2-years-291226025040"
-    },
-    {
-      "title": "Python Fullstack Developer",
-      "company": "Infosys",
-      "location": "Ahmedabad, Hyderabad, Pune",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-30",
-      "tags": [
-        "Full Stack",
-        "Python",
-        "PHP / Laravel"
-      ],
-      "url": "https://www.naukri.com/job-listings-python-fullstack-developer-infosys-hyderabad-pune-ahmedabad-0-to-2-years-291226024140"
     },
     {
       "title": "Lead React.Js Developer with (Java+ Spring Boot+ React.Js)_ Exp: 9+",
@@ -1600,19 +2675,6 @@
       "url": "https://www.linkedin.com/jobs/view/4506510561"
     },
     {
-      "title": "Aws Devops Engineer-5-9 years",
-      "company": "Infosys",
-      "location": "Bengaluru, Hyderabad, Chennai",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-30",
-      "tags": [
-        "DevOps & Cloud",
-        "AWS / Docker"
-      ],
-      "url": "https://www.naukri.com/job-listings-aws-devops-engineer-5-9-years-infosys-hyderabad-chennai-bengaluru-5-to-9-years-301226022059"
-    },
-    {
       "title": "Amazon Connect Engineer",
       "company": "Infosys",
       "location": "Bengaluru, Pune, Chennai",
@@ -2563,6 +3625,102 @@
         "QA / Testing"
       ],
       "url": "https://www.naukri.com/job-listings-ate-testing-engineer-anlage-infotech-visakhapatnam-chennai-bengaluru-3-to-8-years-301226027808"
+    },
+    {
+      "title": "Software Engineer II - Backend Leaning Fullstack",
+      "company": "Rippling",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Backend",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507540252"
+    },
+    {
+      "title": "Full Stack Engineer",
+      "company": "DISH Network Technologies",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506540813"
+    },
+    {
+      "title": "Application Developer-Open Source",
+      "company": "IBM",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4489746488"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Qualys",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4491401109"
+    },
+    {
+      "title": "Java Fullstack Developer",
+      "company": "UBS",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506529196"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Pitney Bowes (PBI)",
+      "location": "Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.naukri.com/job-listings-software-engineer-pitney-bowes-india-pvt-ltd-pune-2-to-4-years-301226502468"
+    },
+    {
+      "title": "Full-stack Developer",
+      "company": "TGG Technologies Private Limited (ChfMart)",
+      "location": "Guwahati, Assam",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505394049"
     },
     {
       "title": "Lead/Senior Developer - AWS CDK, TypeScript",
@@ -11964,20 +13122,6 @@
         "Django / FastAPI"
       ],
       "url": "https://www.linkedin.com/jobs/view/4506164466"
-    },
-    {
-      "title": "Sr. Java Full Stack Developer",
-      "company": "PineQ Lab Technology",
-      "location": "Pune Division, Maharashtra",
-      "is_remote": false,
-      "source": "Linkedin",
-      "date_posted": "2026-12-24",
-      "tags": [
-        "Full Stack",
-        "Java",
-        "Spring Boot"
-      ],
-      "url": "https://www.linkedin.com/jobs/view/4504981369"
     },
     {
       "title": "Senior Backend Developer",
